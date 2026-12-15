@@ -67,8 +67,16 @@ Edit `translations/en.json` and the other languages together, then run:
 python tools/check.py
 ```
 
-It checks that the files are JSON objects with no key twice, that keys are slugs, and that no
-language has an entry, state or event `en.json` lacks. CI runs the same check on every pull request.
+It fails when a file is not a JSON object with no key twice, when a key is not a slug, when a state or
+event value is not a valid Home Assistant translation key (lowercase letters, digits, `_` and `-`), when
+a language has an entry, state or event `en.json` lacks or other `{placeholders}`, or when a file is not
+in the canonical layout. `python tools/check.py --fix` rewrites the files into that layout: 2-space
+indent, UTF-8 text unescaped, properties and roles sorted, fields in the order name, states, events.
+States and events keep the order you write them in.
+
+It also warns, without failing, about stray spaces, translations identical to the English text, and
+entries a language has not translated yet; in CI these appear in the job summary. CI runs the check on
+every pull request, and master only takes pull requests that pass it.
 
 ## Origin and license
 

@@ -1,5 +1,16 @@
 {
   "properties": {
+    "activity": {
+      "name": "Activity",
+      "states": {
+        "cleaning": "Cleaning",
+        "docked": "Docked",
+        "error": "Error",
+        "idle": "Idle",
+        "paused": "Paused",
+        "returning": "Returning"
+      }
+    },
     "add_garment": {
       "name": "Add garment"
     },
@@ -119,6 +130,18 @@
     },
     "average_power_last_15_min": {
       "name": "Average power, last 15 min"
+    },
+    "battery": {
+      "name": "Battery"
+    },
+    "battery_level": {
+      "name": "Battery level",
+      "states": {
+        "critical": "Critical",
+        "high": "High",
+        "low": "Low",
+        "medium": "Medium"
+      }
     },
     "bottom_compartment_mode": {
       "name": "Bottom compartment mode",
@@ -1036,6 +1059,15 @@
     },
     "one_touch_deodorize": {
       "name": "One-touch deodorize"
+    },
+    "operation_state": {
+      "name": "Operation state",
+      "states": {
+        "error": "Error",
+        "paused": "Paused",
+        "running": "Running",
+        "stopped": "Stopped"
+      }
     },
     "oven_state": {
       "name": "Oven state"

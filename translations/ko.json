@@ -1,5 +1,16 @@
 {
   "properties": {
+    "activity": {
+      "name": "동작 상태",
+      "states": {
+        "cleaning": "청소 중",
+        "docked": "충전대",
+        "error": "오류",
+        "idle": "대기 중",
+        "paused": "일시정지",
+        "returning": "충전대로 복귀 중"
+      }
+    },
     "add_garment": {
       "name": "빨래 추가"
     },
@@ -119,6 +130,18 @@
     },
     "average_power_last_15_min": {
       "name": "평균 전력 (15분)"
+    },
+    "battery": {
+      "name": "배터리"
+    },
+    "battery_level": {
+      "name": "배터리 잔량",
+      "states": {
+        "critical": "매우 부족",
+        "high": "충분",
+        "low": "부족",
+        "medium": "보통"
+      }
     },
     "bottom_compartment_mode": {
       "name": "하칸",
@@ -1036,6 +1059,15 @@
     },
     "one_touch_deodorize": {
       "name": "원터치 탈취"
+    },
+    "operation_state": {
+      "name": "작동 상태",
+      "states": {
+        "error": "오류",
+        "paused": "일시정지",
+        "running": "작동 중",
+        "stopped": "정지"
+      }
     },
     "oven_state": {
       "name": "상태"

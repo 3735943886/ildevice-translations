@@ -1061,9 +1061,9 @@
       "name": "원터치 탈취"
     },
     "operation_state": {
-      "name": "작동 상태",
+      "name": "동작 상태",
       "states": {
-        "error": "오류",
+        "error": "오류 - 제품 확인 필요",
         "paused": "일시정지",
         "running": "작동 중",
         "stopped": "정지"

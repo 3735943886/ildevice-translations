@@ -7,7 +7,7 @@
         "cooling": "냉방 중",
         "drying": "제습 중",
         "fan": "송풍 중",
-        "idle": "대기",
+        "idle": "대기 중",
         "off": "꺼짐"
       }
     },
@@ -308,7 +308,7 @@
     "charging_melody": {
       "name": "충전 멜로디",
       "states": {
-        "breeze": "산들바람",
+        "breeze": "산들산들",
         "ice": "얼음",
         "lucky": "행운",
         "marble": "구슬",
@@ -419,7 +419,7 @@
       "name": "사용 중"
     },
     "countdown": {
-      "name": "타이머"
+      "name": "카운트다운"
     },
     "countdown_set": {
       "name": "타이머",
@@ -494,7 +494,7 @@
         "economy_boil": "알뜰삶음",
         "full_load_dry": "많은 빨래 건조",
         "functional_garments": "기능성 의류",
-        "functional_wear": "기능성 의류",
+        "functional_wear": "기능성",
         "garment_refresh": "의류 리프레시",
         "half_load_dry": "적은 빨래 건조",
         "heavy_duty": "찌든때",
@@ -502,7 +502,7 @@
         "intensive_dry": "강력 건조",
         "iron_dry": "다림질 건조",
         "jeans": "청바지",
-        "kids_clothes": "아이옷",
+        "kids_clothes": "아동복",
         "large_dry": "대용량 건조",
         "lingerie_wool": "란제리/울",
         "low_temp_dry": "저온 건조",
@@ -513,7 +513,7 @@
         "outdoor_refresh": "아웃도어 리프레시",
         "pet_care": "펫케어",
         "quick_dry": "급속 건조",
-        "quiet": "저소음",
+        "quiet": "조용조용",
         "rainy_season_dry": "장마철 건조",
         "refresh": "리프레시",
         "rinse_spin": "헹굼+탈수",
@@ -532,7 +532,7 @@
         "steam_sterilize": "스팀 살균",
         "thin_bedding": "얇은 이불",
         "timed_dry": "시간 건조",
-        "towels": "수건",
+        "towels": "타월",
         "turbo_dry": "터보 건조",
         "ultra_delicate": "초섬세",
         "warm_air": "온풍",
@@ -863,7 +863,7 @@
         "kids_wear": "아이옷",
         "pet_care": "펫케어",
         "quick_tub_clean": "빠른 통세척",
-        "quiet": "저소음",
+        "quiet": "조용조용",
         "rainy_day": "장마철",
         "rinse_spin": "헹굼+탈수",
         "rinse_twice": "헹굼 2회",
@@ -875,11 +875,11 @@
         "small_load": "소량",
         "smart_rinse": "스마트 헹굼",
         "speed_wash": "스피드워시",
-        "spin_only": "탈수만",
+        "spin_only": "탈수 단독",
         "sportswear": "스포츠웨어",
         "static_reduce": "정전기 방지",
         "sweat_stain": "땀 얼룩",
-        "towels": "수건",
+        "towels": "타월",
         "wash_dry": "세탁+건조",
         "wrinkle_care": "구김 케어"
       }
@@ -2130,7 +2130,7 @@
         "freeze_protection_paused": "동파 방지 일시정지",
         "freeze_protection_running": "동파 방지 중",
         "initial": "시작 중",
-        "rinse_hold": "헹굼 후 멈춤",
+        "rinse_hold": "헹굼 대기 중",
         "sensing": "감지 중"
       }
     },

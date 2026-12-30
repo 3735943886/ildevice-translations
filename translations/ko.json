@@ -1806,6 +1806,14 @@
     "open": {
       "name": "열기"
     },
+    "operating_mode": {
+      "name": "운전 모드",
+      "states": {
+        "auto": "자동",
+        "bypass": "바이패스",
+        "saving": "절전"
+      }
+    },
     "operation_state": {
       "name": "작동 상태",
       "states": {

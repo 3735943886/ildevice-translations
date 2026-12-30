@@ -1806,6 +1806,14 @@
     "open": {
       "name": "Open"
     },
+    "operating_mode": {
+      "name": "Operating mode",
+      "states": {
+        "auto": "Auto",
+        "bypass": "Bypass",
+        "saving": "Saving"
+      }
+    },
     "operation_state": {
       "name": "Operation state",
       "states": {
